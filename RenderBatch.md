@@ -37,3 +37,38 @@ adds the verticies of a RenderRect to the batch
 - rectToInsert : RenderRect to insert into the batch
 
 ***
+
+### clear
+```cpp
+void clear()
+```
+clears the RenderBatch of its verticies
+
+***
+
+### size
+```cpp
+size_t size()
+```
+returns the current amount of items within the batch
+
+*** 
+
+### getVerticies
+
+```
+std::vector<sf::Vertex>& getVerticies()
+```
+returns the verticies within the renderBatch
+
+***
+
+### draw
+```cpp
+virtual void draw(sf::RenderTarget& target, sf::RenderStates states)const
+```
+draw function of the RenderBatch, draws the entire batch to an sf::RenderTarget
+
+#### parameters
+- target : sf::RenderTarget to draw too
+- states : sfml renderstates of the batch
