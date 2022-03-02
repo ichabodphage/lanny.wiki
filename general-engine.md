@@ -46,3 +46,8 @@ method that causes the engine to begin playing a scene with the name sceneName
 
 #### parameters
 - sceneName : name of the scene to run
+
+***
+# BaseScene
+BaseScene is a class used as a parent class for scene classes used to designate different sections of a game/app that encapsulate differnt behaviors.
+scenes are essential for defining behavior within the engine.
