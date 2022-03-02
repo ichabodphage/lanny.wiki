@@ -43,3 +43,5 @@ lny::RenderSystem localRenderer
 render system instance used as a default renderer
 
 ***
+
+## public members
