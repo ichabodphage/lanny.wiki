@@ -1,4 +1,4 @@
-## description
+# LannyEngine
 LannyEngine is a class with the purpose of managing and loading scenes, along with holding classes that are essential for scenes to function (like asset managemet classes and component management classes.
 
 ## public atributes
