@@ -39,6 +39,8 @@ every class or function within the engine uses namespace `lny`
 - CompShape
 - CompTransform
 
+### helper classes
+- MemoryPool
 
 # todo
 these are features that still need to be implemented into the engine
