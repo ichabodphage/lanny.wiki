@@ -12,6 +12,10 @@ size_t max)
 ```
 default constructer of the render system, called in the constructor of BaseScene.
 
+#### parameters
+- window  : pointer back to engines render window
+- manager : pointer back to scenes entity manager
+- max     : max allowed batch size, automatically initated as max entity count
 ***
 
 ### render
