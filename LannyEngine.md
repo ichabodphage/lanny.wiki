@@ -20,7 +20,7 @@ default constructor
 - assetPath   : path to the folder holding all assets for the engine to load assets from
 - maxEntities : max amount of entities allowed by the engines component manager
 
-
+***
 
 ### loadScene
 
@@ -35,3 +35,4 @@ template method that loads a scene into the engine with SceneType.
 - sceneName : name of scene within the engine
 
 
+***
