@@ -5,11 +5,11 @@ every class or function within the engine uses namespace `lny`
 
 ## classes
 
-### general engine function classes
+### general engine classes
 - LannyEngine
 - BaseScene
 
-### render system classes
+### rendering classes
 - RenderSystem
 - RenderBatch
 - RenderRect
