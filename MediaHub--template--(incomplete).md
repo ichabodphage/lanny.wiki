@@ -5,8 +5,8 @@ MediaHub is a template class used to hold children of BaseMediaManager, all Defa
 ### MediaHub
 #### parameters
 ***
-### get<template>
+### get
 ***
-### setFolder<template>
+### setFolder
 #### parameters
  
