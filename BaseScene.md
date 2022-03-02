@@ -5,7 +5,7 @@ scenes are essential for defining behavior within the engine.
 ## protected members
 
 ### window
-```
+```cpp
 std::shared_ptr<sf::RenderWindow> window
 ```
 pointer back to the engines window
@@ -13,7 +13,7 @@ pointer back to the engines window
 ***
 
 ### entityManager
-```
+```cpp
 lny::EntityManager
 ```
 scenes entity manager
@@ -21,7 +21,7 @@ scenes entity manager
 ***
 
 ### globalEngine
-```
+```cpp
 lny::LannyEngine* globalEngine
 ```
 pointer back to the engine
@@ -29,7 +29,7 @@ pointer back to the engine
 ***
 
 ### globalMedia
-```
+```cpp
 lny::GLOBAL_MEDIA globalMedia
 ```
 pointer back to engines media manager
@@ -37,7 +37,7 @@ pointer back to engines media manager
 ***
 
 ### localRenderer
-```
+```cpp
 lny::RenderSystem localRenderer
 ```
 render system instance used as a default renderer
@@ -47,7 +47,7 @@ render system instance used as a default renderer
 ## public members
 
 ### BaseScene
-```
+```cpp
 BaseScene(
 std::shared_ptr<sf::RenderWindow> localWindow,
 lny::LannyEngine* engine,
@@ -65,7 +65,7 @@ default constructor for scene
 ***
 
 ### kill
-```
+```cpp
 void kill()
 ```
 stops all processes in the scene, automatically called by the engine on the current scene when a new scene is loaded
@@ -73,7 +73,7 @@ stops all processes in the scene, automatically called by the engine on the curr
 ***
 
 ### init()
-```
+```cpp
 virtual void init()
 ```
 function that initalizes all of the scenes inputs and entities, gets called by the engine when a scene is loaded
@@ -83,7 +83,7 @@ function that initalizes all of the scenes inputs and entities, gets called by t
 
 ### run
 
-```
+```cpp
 virtual void run(float delta)
 ```
 function that updates every frame, processes scene event loops that are dependant on how long it took for non frame independant processes to run
@@ -94,7 +94,7 @@ function that updates every frame, processes scene event loops that are dependan
 ***
 
 ### run_frameIndependant
-```
+```cpp
 virtual void run_frameIndependant()
 ```
 function that runs before the run function, runs process that do not rely on knowing the current framerate
