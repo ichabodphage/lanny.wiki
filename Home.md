@@ -3,6 +3,7 @@ here you can find the documentation for the classes and functions that lanny imp
 
 every class or function within the engine uses namespace `lny`
 
+(items without links do not have documentation yet)
 ## classes
 
 ### general engine classes
