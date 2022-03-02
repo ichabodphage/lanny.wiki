@@ -6,14 +6,14 @@ every class or function within the engine uses namespace `lny`
 ## classes
 
 ### general engine classes
-- LannyEngine
-- BaseScene
+- [LannyEngine](https://github.com/ichabodphage/lanny/wiki/LannyEngine)
+- [BaseScene](https://github.com/ichabodphage/lanny/wiki/BaseScene)
 
 ### rendering classes
-- RenderSystem
-- RenderBatch
-- RenderRect
-- Texture
+- [RenderSystem](https://github.com/ichabodphage/lanny/wiki/RenderSystem)
+- [RenderBatch](https://github.com/ichabodphage/lanny/wiki/RenderBatch)
+- [RenderRect](https://github.com/ichabodphage/lanny/wiki/RenderRect)
+- [Texture](https://github.com/ichabodphage/lanny/wiki/Texture)
 
 ### media management classes
 - MediaHub
