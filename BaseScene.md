@@ -45,3 +45,56 @@ render system instance used as a default renderer
 ***
 
 ## public members
+
+### BaseScene
+```
+BaseScene(
+std::shared_ptr<sf::RenderWindow> localWindow,
+lny::LannyEngine* engine,
+lny::GLOBAL_MEDIA* media,
+ComponentMgr* components) 
+```
+default constructor for scene
+
+#### parameters
+- localWindow  : pointer back to the engines RenderWindow
+- engine       : pointer back to the engine
+- media        : pointer to the engines media manager
+- components   : pointer to the engines component manager
+
+***
+
+### kill
+```
+void kill()
+```
+stops all processes in the scene, automatically called by the engine on the current scene when a new scene is loaded
+
+***
+
+### init()
+```
+virtual void init()
+```
+function that initalizes all of the scenes inputs and entities, gets called by the engine when a scene is loaded
+
+
+***
+
+### run
+
+```
+virtual void run(float delta)
+```
+function that updates every frame, processes scene event loops that are dependant on how long it took for non frame independant processes to run
+
+#### parameters
+- delta : amount of time it took for non frame dependant processes to tun
+
+***
+
+### run_frameIndependant
+```
+virtual void run_frameIndependant()
+```
+function that runs before the run function, runs process that do not rely on knowing the current framerate
