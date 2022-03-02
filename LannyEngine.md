@@ -25,7 +25,7 @@ default constructor
 ### loadScene
 
 ```
-loadScene<SceneType>(std::string sceneName)
+void loadScene<SceneType>(std::string sceneName)
 ```
 
 template method that loads a scene into the engine with SceneType.
@@ -36,3 +36,13 @@ template method that loads a scene into the engine with SceneType.
 
 
 ***
+### playScene
+
+```
+void playScene(std::string sceneName)
+```
+
+method that causes the engine to begin playing a scene with the name sceneName
+
+#### parameters
+- sceneName : name of the scene to run
