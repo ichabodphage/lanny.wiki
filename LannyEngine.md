@@ -4,7 +4,7 @@ LannyEngine is a class with the purpose of managing and loading scenes, along wi
 
 ### LannyEngine
 
-```
+```cpp
 LannyEngine(
 sf::VideoMode video,
 std::string name,
@@ -23,7 +23,7 @@ default constructor
 
 ### loadScene
 
-```
+```cpp
 void loadScene<SceneType>(std::string sceneName)
 ```
 
@@ -37,7 +37,7 @@ template method that loads a scene into the engine with SceneType.
 ***
 ### playScene
 
-```
+```cpp
 void playScene(std::string sceneName)
 ```
 
