@@ -17,7 +17,7 @@ every class or function within the engine uses namespace `lny`
 - [Texture](https://github.com/ichabodphage/lanny/wiki/Texture)
 
 ### media management classes
-- MediaHub
+- [MediaHub](https://github.com/ichabodphage/lanny/wiki/MediaHub)
 - BaseMediaManager
   - TextureManager
   - MusicManager
