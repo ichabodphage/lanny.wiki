@@ -5,3 +5,4 @@ the class can be retrived from MediaHub via its get function
 ```cpp
 globalMedia->get<lny::MusicManager>()
 ```
+## public members
