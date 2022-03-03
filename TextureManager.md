@@ -1,7 +1,7 @@
 # TextureManager
 TextureManager is a child class of BaseMediaManager that handles loading of textures within the engine, it can be accessed from the MediaHub via its get template function
 ```cpp
-globalMedia.get<lny::TextureManager>()
+globalMedia->get<lny::TextureManager>()
 ```
 ## public memebers
 
