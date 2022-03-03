@@ -27,7 +27,7 @@ every class or function within the engine uses namespace `lny`
 - [InputHandler](https://github.com/ichabodphage/lanny/wiki/InputHandler)
 - [InputManager](https://github.com/ichabodphage/lanny/wiki/InputManager)
 #### enumerators
-- inputType 
+- [inputType](https://github.com/ichabodphage/lanny/wiki/enum-inputType)
 
 ### Entity classes
 - Entity
