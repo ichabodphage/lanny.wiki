@@ -25,7 +25,7 @@ every class or function within the engine uses namespace `lny`
 ### input management classes
 - [Event](https://github.com/ichabodphage/lanny/wiki/Event)
 - [InputHandler](https://github.com/ichabodphage/lanny/wiki/InputHandler)
-- InputManager
+- [InputManager](https://github.com/ichabodphage/lanny/wiki/InputManager)
 #### enumerators
 - inputType 
 
