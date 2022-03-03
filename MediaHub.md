@@ -16,5 +16,9 @@ template <class managerType> managerType& get()
 template function that returns a media manager with the type managerType
 ***
 ### setFolder
+```cpp
+template <class managerType> void setFolder(std::string path)
+```
+method that sets the subfolder inside of the assets folder to load assets from
 #### parameters
- 
+- path : file path from the assets folder
