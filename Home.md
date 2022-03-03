@@ -23,7 +23,7 @@ every class or function within the engine uses namespace `lny`
   - [MusicManager](https://github.com/ichabodphage/lanny/wiki/MusicManager)
 
 ### input management classes
-- Event
+- [Event](https://github.com/ichabodphage/lanny/wiki/Event)
 - InputHandler
 - InputManager
 
