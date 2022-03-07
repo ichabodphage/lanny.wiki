@@ -11,3 +11,9 @@ Default constructor for Entity.
 #### parameters
 - index : index of the entity in the component table
 - componentManager : component manager for the entities components
+
+### getComponent
+```cpp
+template<typename T> T& getComponent()
+```
+method that gets an entities component with type T from the entities component manager
