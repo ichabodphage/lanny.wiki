@@ -12,8 +12,35 @@ Default constructor for Entity.
 - index : index of the entity in the component table
 - componentManager : component manager for the entities components
 
+***
+
 ### getComponent
 ```cpp
 template<typename T> T& getComponent()
 ```
 method that gets an entities component with type T from the entities component manager
+
+***
+
+### hasComponent
+```cpp
+template<typename T> bool hasComponent()
+```
+method that returns a boolean value for wheather or not the enity has a specific component of Type T
+
+***
+
+### isActive
+```cpp
+bool isActive()
+```
+method that returns a boolean value for wheather or not the entity is active
+
+***
+
+### destroy
+```cpp
+void destroy()
+```
+method that marks the entity for deletion in the next frame
+
