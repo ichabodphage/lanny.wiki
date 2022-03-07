@@ -26,7 +26,7 @@ method that gets an entities component with type T from the entities component m
 ```cpp
 template<typename T> bool hasComponent()
 ```
-method that returns a boolean value for wheather or not the enity has a specific component of Type T
+returns a boolean value for wheather or not the enity has a specific component of Type T
 
 ***
 
@@ -34,7 +34,7 @@ method that returns a boolean value for wheather or not the enity has a specific
 ```cpp
 bool isActive()
 ```
-method that returns a boolean value for wheather or not the entity is active
+returns a boolean value for wheather or not the entity is active
 
 ***
 
@@ -42,5 +42,10 @@ method that returns a boolean value for wheather or not the entity is active
 ```cpp
 void destroy()
 ```
-method that marks the entity for deletion in the next frame
+marks the entity for deletion in the next frame
 
+### getid
+```cpp
+size_t getid()
+```
+returns the id of the entity
