@@ -30,8 +30,8 @@ every class or function within the engine uses namespace `lny`
 - [inputType](https://github.com/ichabodphage/lanny/wiki/enum-inputType)
 
 ### Entity classes
-- Entity
-- ComponentManager template
+- [Entity](https://github.com/ichabodphage/lanny/wiki/Entity)
+- ComponentManager
 - EntityManager
 
 ### entity component classes
