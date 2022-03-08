@@ -44,9 +44,3 @@ every class or function within the engine uses namespace `lny`
 ### helper classes
 - MemoryPool
 
-# todo
-these are features that still need to be implemented into the engine
-
-- [ ] implement method of allowing scenes to use different components from one another and transfer component management to scenes from the engine
-- [ ] implement a render system that is more in line with standard ECS architecture
-- [ ] implement texture atlassing/spritesheet support
