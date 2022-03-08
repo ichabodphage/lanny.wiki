@@ -1,0 +1,2 @@
+# EntityManager
+EntityManager is a factory class that produces and manages entity objects used to interface with the engines component manager. EntityManager is allready instansiated by BaseScene by default
