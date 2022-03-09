@@ -36,10 +36,10 @@ every class or function within the engine uses namespace `lny`
 
 ### entity component classes
 - [Component](https://github.com/ichabodphage/lanny/wiki/Component)
-- CompBB
-- CompMovement
-- CompShape
-- CompTransform
+  - CompBB
+  - CompMovement
+  - CompShape
+  - CompTransform
 
 ### helper classes
 - MemoryPool
