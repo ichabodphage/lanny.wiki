@@ -56,3 +56,7 @@ resizes the component table to hold a new amount of entities
 ***
 
 ### getEntityLimit
+```cpp
+size_t getEntityLimit()
+```
+returns the current max amount of entities suported by the component table
