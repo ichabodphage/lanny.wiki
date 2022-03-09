@@ -35,7 +35,7 @@ every class or function within the engine uses namespace `lny`
 - [EntityManager](https://github.com/ichabodphage/lanny/wiki/EntityManager)
 
 ### entity component classes
-- Component
+- [Component](https://github.com/ichabodphage/lanny/wiki/Component)
 - CompBB
 - CompMovement
 - CompShape
