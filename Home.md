@@ -39,7 +39,6 @@ every class or function within the engine uses namespace `lny`
   - CompBB
   - CompMovement
   - CompShape
-  - CompTransform
 
 ### helper classes
 - MemoryPool
