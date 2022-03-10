@@ -1,5 +1,5 @@
 # CompShape
-#### extends Component
+#### extends [Component](https://github.com/ichabodphage/lanny/wiki/Component)
 CompShape is a component that holds an `lny::RenderRect`, the component is primarily used to define a renderable set of verticies used on a specific entity
 ## public members
 ### CompShape
