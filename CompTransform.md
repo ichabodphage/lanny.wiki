@@ -1,5 +1,5 @@
 # CompTransform
-#### extends Component
+#### extends [Component](https://github.com/ichabodphage/lanny/wiki/Component)
 CompTransform is an entity component that holds the transform of an entity, transform encapsulates entity positon, and is used by the render system to properly position entities
 ## public members
 
