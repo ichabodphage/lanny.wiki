@@ -1,5 +1,5 @@
 # CompBB
-#### extends Component
+#### extends [Component](https://github.com/ichabodphage/lanny/wiki/Component)
 CompBB is an entity component that represents an alligned axis bounding box for basic hittests
 
 ## public members
