@@ -38,7 +38,7 @@ every class or function within the engine uses namespace `lny`
 - [Component](https://github.com/ichabodphage/lanny/wiki/Component)
   - [CompBB](https://github.com/ichabodphage/lanny/wiki/CompBB)
   - [CompMovement](https://github.com/ichabodphage/lanny/wiki/CompMovement)
-  - CompShape
+  - [CompShape](https://github.com/ichabodphage/lanny/wiki/CompShape)
   - CompTransform
 
 ### helper classes
