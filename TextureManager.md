@@ -1,5 +1,5 @@
 # TextureManager
-#### extends BaseMediaManager
+#### extends [BaseMediaManager](https://github.com/ichabodphage/lanny/wiki/BaseMediaManager)
 TextureManager is a class that handles loading of textures within the engine, it can be accessed from the MediaHub via its get template function
 ```cpp
 globalMedia->get<lny::TextureManager>()
