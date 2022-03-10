@@ -1,5 +1,5 @@
 # MusicManager
-#### extends BaseMediaManager
+#### extends [BaseMediaManager](https://github.com/ichabodphage/lanny/wiki/BaseMediaManager)
 MusicManager is a class that handles loading and playing of music. MusicManager is designed for playing long audio files once at a time, and is not meant for playing multiple sounds all at once.
 
 the class can be retrived from MediaHub via its get function
