@@ -42,5 +42,5 @@ every class or function within the engine uses namespace `lny`
   - [CompTransform](https://github.com/ichabodphage/lanny/wiki/CompTransform)
 
 ### helper classes
-- [MemoryPool(incomplete page)](https://github.com/ichabodphage/lanny/wiki/MemoryPool(incomplete))
+- [MemoryPool](https://github.com/ichabodphage/lanny/wiki/MemoryPool)
 
