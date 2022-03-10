@@ -1,5 +1,5 @@
 # CompMovement
-#### extends Component
+#### extends [Component](https://github.com/ichabodphage/lanny/wiki/Component)
 CompMovement is a component that is used determine an entities velocity, CompMovement should not be confused with CompTransform, which gives an entity its position.
 
 ## public members
